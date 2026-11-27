@@ -14,6 +14,10 @@ A Wayland shell for Niri, built with Go and GTK4.
 
 A terminal video dithering tool written in Go.
 
+### [nanowork](https://github.com/bolbolius/nanowork)
+
+A Nano proof-of-work generator and work server with an AVX-512 blake2b core, about 7x faster than nano-work-server.
+
 ### [terminal-dotfiles](https://github.com/bolbolius/terminal-dotfiles)
 
 My daily dotfiles for terminal.

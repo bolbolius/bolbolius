@@ -45,7 +45,6 @@ A lightweight VLESS-over-WS proxy for Cloudflare Workers.
   <br>
 
   <img src="./git.svg" width="40" height="40">
-  <img src="./neovim.svg" width="40" height="40">
   <img src="./cloudflare.svg" width="40" height="40">
   <img src="./raspberrypi.svg" width="40" height="40">
 
@@ -54,8 +53,5 @@ A lightweight VLESS-over-WS proxy for Cloudflare Workers.
   <img src="./voidlinux.svg" width="40" height="40">
   <img src="./alpinelinux.svg" width="40" height="40">
   <img src="./linux.svg" width="40" height="40">
-  <img src="./zsh.svg" width="40" height="40">
-  <img src="./niri.svg" width="40" height="40">
   <img src="./openwrt.svg" width="40" height="40">
-  <img src="./gtk.svg" width="40" height="40">
 </p>
